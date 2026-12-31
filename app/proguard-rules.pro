@@ -1,0 +1,3 @@
+-keep class hev.htproxy.** { *; }
+-keep class org.snakeyaml.engine.** { *; }
+-dontwarn org.snakeyaml.engine.**

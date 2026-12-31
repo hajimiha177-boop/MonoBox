@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MonoBox</string>
+    <string name="vpn_channel">MonoBox VPN</string>
+    <string name="vpn_running">sing-box 核心运行中</string>
+</resources>
