@@ -1,0 +1,21 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+.kotlin/
+
+# Keep the repository source-only: no packaged apps or native libraries.
+*.apk
+*.so
+*.aar
+*.jks
+*.keystore
+/release/
+/app/libs/
+/app/src/main/jniLibs/
